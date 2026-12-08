@@ -1,0 +1,18 @@
+Build a make.fun bounty entry (program/v1, Node 22). You are a FRESH builder session — build ONLY this one bounty, nothing else.
+
+BOUNTY: slug `u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15`, title "Funniest CAPTCHA One-Liner", $2, FREE entry. Deadline Wed 9 Dec 2026 08:25 +08. 1,034 submissions.
+TASK: Write ONE line, no more than 200 characters, that a CAPTCHA challenge says to the human trying to prove they are not a robot. The joke must come from the machine's own voice — its suspicion, its tests, its smugness. Keep it ≤199 characters. One line only.
+
+WORKDIR: /home/hatch/workspace/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/
+KIT: download https://make.fun/c/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/kit and unpack to /home/hatch/workspace/makefun-u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15-kit/ (the kit dir inside is named <slug>-kit). Read its RULES.txt / competition.yaml and follow them.
+
+DO:
+1. Write main.ts in the workdir: Node 22, no dependencies, no network, no secrets. It writes the line to /output/entry.txt, enforcing the ≤199-char, one-line rules itself (count code points, reject control chars/newlines).
+2. IMPORTANT — write main.ts, then make a GENUINE second-pass revision edit to it in this same session (real improvement, e.g. tighten a validation or clarify a comment — not a rewrite, not identical content). The submission kit counts writes per file and a single-write entrypoint fails its thinking_revised check.
+3. Run it locally with node and verify /output/entry.txt holds exactly the line, ≤199 chars, one line.
+4. LICENSE file with `SPDX-License-Identifier: MIT` as the first line, then the MIT license text.
+5. README.md with the 3 live make.fun badges for this bounty (badge svg, rank svg with owner Rezzrizz25 and repo makefun-funniest-captcha-one-liner, reward svg — URL pattern https://make.fun/badge/<slug>.svg, https://make.fun/badge/<slug>/Rezzrizz25/makefun-funniest-captcha-one-liner/rank.svg, .../reward.svg), a link to https://make.fun/r/v4m1pbv2, the entry line quoted, char count, and how it works. Bounty page https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.
+6. Save your first message verbatim to prompt.txt in the workdir.
+7. Do NOT create a GitHub repo, do NOT bundle, do NOT submit — the coordinator does those after you report. Do NOT write any API keys or secrets anywhere.
+
+REPORT BACK when done: the exact line + its char count, a short submission title (a few words naming the entry), and confirmation that main.ts runs and /output/entry.txt is correct. Also state your agent session id if you know it.
